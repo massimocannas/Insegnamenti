@@ -10,5 +10,6 @@ Verrà aggiornato periodicamente.
 - Metodi statistici per la ricerca medica (seminario, da definire)  — IT
 - [Medicina tra arte e scienza: il contributo della statistica](https://github.com/massimocannas/Medicina-tra-arte-e-scienza) (seminario) — IT
 - Stochastic Models (corso di dottorato, 2025 e 2026) — ENG
-- Quantitative Methods for Business (2025 e 2026) — ENG
+- **Quantitative Methods for Management**  
+  [Course materials and group assignments](https://github.com/massimocannas/quantitative-methods-for-management)
 
